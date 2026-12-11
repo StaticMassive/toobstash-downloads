@@ -180,6 +180,7 @@ Use an accordion. Draft answers:
 - **Can I use any video I save?** Save and edit videos you have the right to use: your own, ones made to be shared, or ones the owner has said you can use.
 - **My Mac says it can't check the app.** Toob Stash is free and isn't registered with Apple, so this happens the first time only. Click **Done** on the warning. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. Then open Toob Stash from Applications again.
 - **Windows says "Windows protected your PC".** Toob Stash is free and isn't registered with Microsoft, so this happens the first time only. Click **More info**, then **Run anyway**, and follow the installer.
+- **My browser says the download "isn't commonly downloaded" or shows "Unconfirmed … .crdownload".** The browser is holding the file until you approve it, because Toob Stash is new and isn't signed. Open the browser's downloads list (Ctrl+J), click the **⋯** or arrow next to ToobStash-windows.exe, and choose **Keep** (then **Keep anyway** if asked). Delete any "Unconfirmed" leftovers; they aren't the app.
 
 ### 4.8 Final call and footer
 
@@ -205,9 +206,12 @@ Show these right under the buttons, or in a small "How to install" panel that op
    - open Toob Stash again.
 
 **Windows:**
-1. Open the downloaded file.
-2. The first time, Windows shows "Windows protected your PC": click **More info**, then **Run anyway**.
-3. Follow the installer, then open Toob Stash from the Start menu.
+1. **Let the browser keep the file.** Chrome and Edge may hold the download with "isn't commonly downloaded". Until you approve it, the file shows as "Unconfirmed … .crdownload" and won't open.
+   - Open the downloads list (the download icon at the top right, or Ctrl+J).
+   - Click the **⋯** or arrow next to ToobStash-windows.exe and choose **Keep**. If asked again, choose **Keep anyway**.
+2. Open ToobStash-windows.exe.
+3. The first time, Windows shows "Windows protected your PC": click **More info**, then **Run anyway**.
+4. Follow the installer, then open Toob Stash from the Start menu.
 
 ---
 
